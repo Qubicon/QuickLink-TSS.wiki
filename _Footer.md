@@ -1,0 +1,1 @@
+[1] -  ISTQB: `regression testing`, https://glossary.istqb.org/en_US/term/regression-testing-1-3

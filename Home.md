@@ -1,3 +1,4 @@
 Welcome to the QuickLink-TSS wiki!
 
 1. [Prezentarea proiectului inițial](https://github.com/Qubicon/QuickLink-TSS/wiki/1.-Prezentarea-proiectului-ini%C8%9Bial)
+2. [Implementarea testelor în k6](https://github.com/Qubicon/QuickLink-TSS/wiki/2.-Implementarea-testelor-%C3%AEn-k6)
